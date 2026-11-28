@@ -1,7 +1,7 @@
 # Laberintos: BFS, DFS y Dijkstra
 
 Programa en Java que resuelve laberintos con tres algoritmos de búsqueda y muestra 
-el recorrido animado en la terminal y en una interfaz gráfica con Swing.
+el recorrido animado en la terminal.
 El programa carga un laberinto desde un archivo de texto, lo traduce como grafo 
 no dirigido y lo resuelve con DFS, BFS y Dijkstra. 
 
@@ -72,6 +72,9 @@ Los espacios iniciales y finales de cada línea **se conservan** (no se usa `tri
 líneas). Las tabulaciones no sustituyen espacios.
 
 En el directorio [Ejemplos Laberintos](Ejemplos%20Laberintos) se encuentran 3 laberintos de distintos casos, pruebalos.
+
+Es importante copiar y pegar la ruta del laberinto para poder utilizarlo, puedes ejecutarlo con el Absolute Path que se brinda al hacer click derecho 
+en los archivos .txt de la carpeta Ejecutar Laberinto
 
 Genera tus propios laberintos: https://www.delorie.com/game-room/mazes/genmaze.cgi
 

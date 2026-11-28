@@ -22,7 +22,7 @@ Además cuenta con interfaz realizada en Swing.
 
 ```bash
 git clone https://github.com/CLLCZ/Laberintos-Fundamentos-de-Computacion3
-cd Laberintos-Fundamentos-de-Computacion3\src\main\java
+cd Laberintos-Fundamentos-de-Computacion3
 ```
 
 ### Con Maven

@@ -6,7 +6,7 @@ import java.util.List;
 
 public class PanelLaberinto extends JPanel {
     private static final char PARED_H = '-', PARED_V = '|', ESQUINA = '+';
-    private static final char VISITADO = '*', CAMINO = '#', ACTUAL = ':';
+    private static final char VISITADO = '.', CAMINO = '*', ACTUAL = '@';
     private static final char ENTRADA = 'E', SALIDA = 'S';
 
     private static final Color C_PARED = Color.GRAY;

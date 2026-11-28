@@ -8,10 +8,6 @@ public class ResultadoBusqueda {
     private boolean solucionEncontrada;
     private long tiempoNanos;
 
-    public ResultadoBusqueda() {
-        //  rol B
-    }
-
     public List<Vertice> getVisitados() { return visitados; }
     public List<Vertice> getCamino() { return camino; }
     public boolean isSolucionEncontrada() { return solucionEncontrada; }

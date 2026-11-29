@@ -101,10 +101,14 @@ Genera tus propios laberintos: https://www.delorie.com/game-room/mazes/genmaze.c
 
 - **Anthropic, Claude (Versión Sonnet):** apoyo en el entendimiento y el diseño de algunas clases y revisión de código.
 - **DeepSeek, DeepSeek (Versión V3):** apoyo en el entendimiento de las instrucciones, en división de las tareas y en la realización de estas. 
-- 
+
 ## Flujo de trabajo
 
 Issues para repartir tareas, pull requests con revisión del
 compañero antes de integrar, y commits descriptivos. El historial refleja las aportaciones
 de cada integrante.
 
+## Extras implementados
+Interfaz gráfica con Swing (selector de archivos, animación con pausa configurable, pestañas para las tres soluciones, desplazamiento para laberintos grandes).
+Tiempos de búsqueda con System.nanoTime(), mostrados en milisegundos.
+Este README.
